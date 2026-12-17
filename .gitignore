@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+virtual_farm.db
+.DS_Store
+.env
+.venv/
+ngrok.yml
